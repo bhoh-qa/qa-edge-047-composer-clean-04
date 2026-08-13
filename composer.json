@@ -1,0 +1,7 @@
+{
+  "name": "labqa/composer-clean-04",
+  "require": {
+    "monolog/monolog": "3.7.0",
+    "guzzlehttp/guzzle": "7.9.2"
+  }
+}
